@@ -11,7 +11,7 @@ ENTRY = (
 )
 
 
-# The gate allows 1 to 160 characters; this line is 127.
+# The gate allows 1 to 160 characters; this line is 126.
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
